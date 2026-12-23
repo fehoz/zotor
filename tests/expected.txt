@@ -1,0 +1,3 @@
+sample.md:3: img/flow.png
+sample.md:5: ./img/photo.jpg
+sample.md:12: http://old.example.com/assets/logo.svg
